@@ -50,7 +50,7 @@
 **Attendance:** Aren Kaspar, Layla Beylouneh, Mohammed Allahham, Mathieu Jazrawi, Mohamed Ali Bahi, Wassim Dakka, Rim Charafeddine
 
 ## Meeting 5
-**Time and Date:** 28/02/2025 2:45-4:25
+**Time and Date:** 21/02/2025 2:45-4:25
 
 **Description:** Meeting with TA during lab
 - Work for sprint 2 had already begun
