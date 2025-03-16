@@ -62,7 +62,7 @@
 
 **Attendance:** Aren Kaspar, Layla Beylouneh, Mohammed Allahham, Mathieu Jazrawi, Mohamed Ali Bahi, Wassim Dakka, Rim Charafeddine
 
-##Meeting 6
+## Meeting 6
 **Time and Date:** 15/03/2025
 
 **Description:** Meeting between ourselves
