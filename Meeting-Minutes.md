@@ -66,10 +66,10 @@
 **Time and Date:** 15/03/2025
 
 **Description:** Meeting between ourselves
--Talked about what was done and what was left for sprint 3
--Talked about adding documentation between code lines to keep everyone on the same page
--Find ideas for potential additional features
--Found ways to optimize our project (ex: make a back button, put a hover effect to let users know what user/group they are selecting)
+- Talked about what was done and what was left for sprint 3
+- Talked about adding documentation between code lines to keep everyone on the same page
+- Find ideas for potential additional features
+- Found ways to optimize our project (ex: make a back button, put a hover effect to let users know what user/group they are selecting)
 
 **Attendance:** Aren Kaspar, Layla Beylouneh, Mohammed Allahham, Mathieu Jazrawi, Mohamed Ali Bahi, Wassim Dakka, Rim Charafeddine
 
