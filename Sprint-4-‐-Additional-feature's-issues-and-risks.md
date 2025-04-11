@@ -7,8 +7,7 @@ This feature allows users to upload and send images along with their messages in
 | Issue                                                                 | Risk Level | Priority | Notes / Suggested Fix                                                                 |
 |-----------------------------------------------------------------------|------------|----------|----------------------------------------------------------------------------------------|
 | File validation missing (type, size)                                  | Medium     | Medium   | Add client-side checks to restrict file size and validate MIME type                   |
-| No upload progress or failure feedback                                | Medium     | Medium   | Introduce a loading spinner or toast notification for better UX                       |
-| No image preview before sending                                       | Low        | Low      | Consider adding a small preview thumbnail after file selection                        |
+| No upload progress or failure feedback                                | Medium     | Medium   | Introduce a loading spinner or toast notification for better UX                       |                       |
 | Firebase Storage path may overwrite existing files (same file names) | High       | High     | Append unique identifier (e.g., timestamp or UUID) to file name before upload         |
 | No retry mechanism on upload failure                                  | Medium     | Medium   | To add
 
