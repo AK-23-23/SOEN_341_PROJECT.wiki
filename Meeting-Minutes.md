@@ -114,7 +114,7 @@
 - Talked about issues encountered in the project regarding testing
 - Went through the project's diagram and architecture
 
-**Attendance:** Aren Kaspar, Layla Beylouneh, Mohammed Allahham, Mohamed Ali Bahi, Rim Charafeddine
+**Attendance:** Aren Kaspar, Layla Beylouneh, Mohammed Allahham, Mathieu Jazrawi, Mohamed Ali Bahi, Wassim Dakka, Rim Charafeddine
 
 ## Meeting 11
 **Time and Date:** 10/04/2025
