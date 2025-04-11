@@ -63,6 +63,16 @@
 **Attendance:** Aren Kaspar, Layla Beylouneh, Mohammed Allahham, Mathieu Jazrawi, Mohamed Ali Bahi, Wassim Dakka, Rim Charafeddine
 
 ## Meeting 6
+**Time and Date:** 7/03/2025
+
+**Description:** Meeting with TA during lab online
+- Talked about issues encountered with the code
+- Asked specification about new feature
+- Verified with the TA that the project was going towards the right direction with the implementation of the three features
+
+**Attendance:** Aren Kaspar, Layla Beylouneh, Mohammed Allahham, Mathieu Jazrawi, Mohamed Ali Bahi, Wassim Dakka, Rim Charafeddine
+
+## Meeting 7
 **Time and Date:** 15/03/2025
 
 **Description:** Meeting between ourselves
@@ -73,3 +83,45 @@
 
 **Attendance:** Aren Kaspar, Layla Beylouneh, Mohammed Allahham, Mathieu Jazrawi, Mohamed Ali Bahi, Wassim Dakka, Rim Charafeddine
 
+## Meeting 8
+**Time and Date:** 28/03/2025
+
+**Description:** Meeting with TA during lab online
+- Talked about unit testing and how to implement it
+- Talked about encountered issue with additional feature and how to fix it
+- Asked about the acceptance testing and how to implement it
+- Did a check up on the project and verified if the we were on the right track
+
+**Attendance:** Aren Kaspar, Layla Beylouneh, Mohammed Allahham, Mathieu Jazrawi, Mohamed Ali Bahi, Wassim Dakka, Rim Charafeddine
+
+## Meeting 9
+**Time and Date:** 04/04/2025
+
+**Description:** Meeting with TA during lab online
+- Quick check up with the TA about the project
+- Went through issues and questions concerning unit testing, acceptance testing, and continuous integration
+- Talked about static analysis tools required  
+
+**Attendance:** Aren Kaspar, Layla Beylouneh, Mohammed Allahham, Mathieu Jazrawi, Mohamed Ali Bahi, Wassim Dakka, Rim Charafeddine
+
+## Meeting 10
+**Time and Date:** 07/04/2025
+
+**Description:** Meeting between ourselves
+- Talked about report lab and divided the tasks of each member
+- Talked about the oral presentation and divided the tasks of each member
+- Created the required PowerPoint for the oral presentation
+- Talked about issues encountered in the project regarding testing
+- Went through the project's diagram and architecture
+
+**Attendance:** Aren Kaspar, Layla Beylouneh, Mohammed Allahham, Mohamed Ali Bahi, Rim Charafeddine
+
+## Meeting 11
+**Time and Date:** 10/04/2025
+
+**Description:** Meeting with TA  online
+- Went through issues regarding the code
+- Practiced the oral presentation 
+- Talked about the improvements to make regarding the content of the presentation as well as the PowerPoint's structure
+
+**Attendance:** Aren Kaspar, Layla Beylouneh, Mohammed Allahham, Mathieu Jazrawi, Mohamed Ali Bahi, Wassim Dakka, Rim Charafeddine
