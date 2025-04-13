@@ -7,7 +7,7 @@ Priority : High (Core Feature)
 
 # Acceptance Criteria
 
-## Create New Group Chat: 
+## Create New Group Chat 
 User clicks on "+" icon next to "New Group Name";
 User enters a group Name;
 User clicks on "+" icon next to "Add Member ID";
@@ -16,7 +16,7 @@ User confirms that group has been created.
 
 Test Results : Success.
 
-## Delete Group Chat:
+## Delete Group Chat
 User Click on garbage icon next to Group Chat Name;
 User confirms deletion of Group Chat.
 
