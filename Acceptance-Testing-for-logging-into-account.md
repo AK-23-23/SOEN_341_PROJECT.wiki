@@ -6,10 +6,10 @@ The login system should provide authentication using a valid email and password 
 ## Priority: High 
 
 # Acceptance Criteria:
-•	User enters a valid email and password in the login form.
-•	The system authenticates the credentials.
-•	Upon success, user is redirected to their personal dashboard.
-•	If credentials are incorrect, an error message is shown.
-•	Password input should be hidden/obscured for security.
+- User enters a valid email and password in the login form.
+- The system authenticates the credentials.
+- Upon success, user is redirected to their personal dashboard.
+- If credentials are incorrect, an error message is shown.
+- Password input should be hidden/obscured for security.
 
 **Test**: Success 
