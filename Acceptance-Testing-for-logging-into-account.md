@@ -1,7 +1,7 @@
 # User Story: 
 
 As a user, I want to log into my account securely, so that I can access my personal dashboard.[#19]
-The login system should provide authentication using a valid email and password combination. The system should verify credentials and redirect the user to a personalized dashboard view upon successful login. Invalid login attempts should be handled gracefully with a clear error message.
+- The login system should provide authentication using a valid email and password combination. The system should verify credentials and redirect the user to a personalized dashboard view upon successful login. Invalid login attempts should be handled gracefully with a clear error message.
 ### Risk: Low
 ### Priority: High 
 
