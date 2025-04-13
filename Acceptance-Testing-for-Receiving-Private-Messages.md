@@ -7,7 +7,7 @@ As a user, I want to receive a private message from another user in a private ch
 ### Risk: Low 
 ### Priority: High
 
-Acceptance Criteria:
+# Acceptance Criteria:
 - A user can select another user to initiate a private message.
 - A private chat window is created between both users.
 - The recipient sees the message in real-time or after a page refresh.
