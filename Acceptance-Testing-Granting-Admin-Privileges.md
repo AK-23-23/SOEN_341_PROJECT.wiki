@@ -4,7 +4,7 @@ As an administrator, I need the ability to elevate the privileges of other regis
 
 Risk: High
 
-Priority: High 
+Priority: Medium 
 
 
 ***
@@ -18,4 +18,4 @@ Priority: High
 * The system updates the selected user's role/status to 'administrator'.
 * Users who are not administrators cannot access the user management interface or perform the 'Make Admin' action.
 
-Test Results: **Success**
+Test Results: **To be tested**
